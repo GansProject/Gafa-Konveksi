@@ -1,0 +1,284 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script>
+        document.documentElement.classList.add('js');
+        setTimeout(function () { if (!window.__revealReady) document.documentElement.classList.remove('js'); }, 3500);
+    </script>
+    <title>GAFA Konveksi &amp; Sablon | Konveksi &amp; Sablon Kaos Custom Surabaya</title>
+    <meta name="description" content="Konveksi dan sablon custom di Surabaya: kaos, polo, hoodie, jersey, PDL, wearpack. Produksi sendiri, melayani komunitas, perusahaan, organisasi, dan brand.">
+    <link rel="canonical" href="http://127.0.0.1:8000">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="images/icon-180.png">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="GAFA Konveksi &amp; Sablon">
+    <meta property="og:title" content="GAFA Konveksi &amp; Sablon | Konveksi &amp; Sablon Kaos Custom Surabaya">
+    <meta property="og:description" content="Konveksi dan sablon custom di Surabaya: kaos, polo, hoodie, jersey, PDL, wearpack. Produksi sendiri, melayani komunitas, perusahaan, organisasi, dan brand.">
+    <meta property="og:url" content="http://127.0.0.1:8000">
+            <meta property="og:image" content="images/hero.jpg">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script type="module" src="http://[::1]:5173/@vite/client"></script><link rel="stylesheet" href="http://[::1]:5173/resources/css/app.css" /><script type="module" src="http://[::1]:5173/resources/js/app.js"></script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"GAFA Konveksi & Sablon","url":"http://127.0.0.1:8000","telephone":"+6285257919974","address":{"@type":"PostalAddress","addressLocality":"Surabaya","addressRegion":"Jawa Timur","addressCountry":"ID","streetAddress":"Jl. Saritama Gg. Gotong Royong, Gadel, Kec. Tandes, Surabaya, Jawa Timur"}}</script>
+</head>
+<body class="min-h-screen">
+
+
+<header x-data="{ open: false, scrolled: false }" x-on:scroll.window.passive="scrolled = window.scrollY > 4"
+        x-bind:class="scrolled ? 'shadow-sm' : ''"
+        class="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur transition-shadow duration-300">
+    <div class="container-x flex h-16 items-center justify-between lg:h-[72px]">
+        <a href="http://127.0.0.1:8000" class="flex items-center gap-3" aria-label="GAFA Konveksi &amp; Sablon">
+                            <img src="images/logo.png" alt="GAFA Konveksi &amp; Sablon" class="h-9 w-auto sm:h-10 lg:h-11"> <span class="hidden border-l border-slate-300 pl-3 text-[10px] font-semibold uppercase leading-tight tracking-[0.2em] text-royal sm:block">Konveksi<br>&amp; Sablon</span>
+                    </a>
+
+        <nav class="hidden items-center gap-9 lg:flex" aria-label="Menu utama">
+                            <a href="http://127.0.0.1:8000"  aria-current="page"                    class="nav-link text-sm font-medium transition-colors duration-200 hover:text-navy text-navy">Beranda</a>
+                            <a href="layanan"                    class="nav-link text-sm font-medium transition-colors duration-200 hover:text-navy text-muted">Layanan</a>
+                            <a href="tentang-kami"                    class="nav-link text-sm font-medium transition-colors duration-200 hover:text-navy text-muted">Tentang Kami</a>
+                            <a href="kontak"                    class="nav-link text-sm font-medium transition-colors duration-200 hover:text-navy text-muted">Kontak</a>
+                    </nav>
+
+        <div class="flex items-center gap-3">
+            <a href="https://wa.me/6285257919974?text=Halo%20GAFA%2C%20saya%20ingin%20konsultasi%20pemesanan."  target="_blank" rel="noopener"                class="btn-primary hidden !px-5 !py-2.5 sm:inline-flex">Pesan Sekarang</a>
+
+            <button type="button" class="inline-flex h-10 w-10 items-center justify-center rounded-lg text-navy hover:bg-soft lg:hidden"
+                    x-on:click="open = !open" x-bind:aria-expanded="open" aria-label="Buka menu">
+                <svg x-show="!open" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+                <svg x-show="open" x-cloak class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg>
+            </button>
+        </div>
+    </div>
+
+    <div x-show="open" x-cloak
+         x-transition:enter="transition ease-out duration-200" x-transition:enter-start="opacity-0 -translate-y-2" x-transition:enter-end="opacity-100 translate-y-0"
+         x-transition:leave="transition ease-in duration-150" x-transition:leave-start="opacity-100" x-transition:leave-end="opacity-0"
+         class="border-t border-slate-200 bg-white lg:hidden">
+        <nav class="container-x flex flex-col py-3" aria-label="Menu mobile">
+                            <a href="http://127.0.0.1:8000" x-on:click="open = false"
+                   class="border-b border-slate-100 py-3.5 text-base font-medium text-navy">Beranda</a>
+                            <a href="layanan" x-on:click="open = false"
+                   class="border-b border-slate-100 py-3.5 text-base font-medium text-muted">Layanan</a>
+                            <a href="tentang-kami" x-on:click="open = false"
+                   class="border-b border-slate-100 py-3.5 text-base font-medium text-muted">Tentang Kami</a>
+                            <a href="kontak" x-on:click="open = false"
+                   class="border-b border-slate-100 py-3.5 text-base font-medium text-muted">Kontak</a>
+                        <a href="https://wa.me/6285257919974?text=Halo%20GAFA%2C%20saya%20ingin%20konsultasi%20pemesanan."  target="_blank" rel="noopener"  class="btn-primary mt-4">Pesan Sekarang</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    
+
+<div class="relative isolate overflow-hidden">
+            <div class="photo-fade" style="--bg-img: url('images/bg-hero.jpg'); --op: .14; --pos: center" aria-hidden="true"></div>
+    <section class="container-x grid items-center gap-12 pb-12 pt-12 sm:pt-16 lg:grid-cols-12 lg:gap-16 lg:pb-20 lg:pt-20">
+    <div class="lg:col-span-6">
+        <p class="anim-up text-sm font-medium text-muted">GAFA Konveksi &amp; Sablon, Surabaya</p>
+        <h1 class="anim-up mt-4 text-4xl font-bold leading-[1.1] tracking-tight text-navy sm:text-5xl lg:text-[3.25rem]" style="--d: 80ms">
+            Wujudkan Identitas Brand Anda Bersama GAFA.
+        </h1>
+        <p class="anim-up mt-6 max-w-lg text-lg leading-relaxed text-muted" style="--d: 160ms">
+            Solusi konveksi dan sablon custom untuk kebutuhan komunitas, perusahaan, organisasi, dan brand Anda.
+        </p>
+        <div class="anim-up mt-9 flex flex-col gap-3 sm:flex-row" style="--d: 240ms">
+            <a href="https://wa.me/6285257919974?text=Halo%20GAFA%2C%20saya%20ingin%20konsultasi%20kebutuhan%20konveksi%2Fsablon%20custom."  target="_blank" rel="noopener"  class="btn-primary">Konsultasi Sekarang</a>
+            <a href="layanan" class="btn-outline">Lihat Layanan</a>
+        </div>
+        <p class="anim-up mt-6 text-sm text-muted" style="--d: 320ms">
+            Minimal order <span class="font-semibold text-navy">12 pcs (1 lusin)</span>. Harga dikonfirmasi sesuai spesifikasi.
+        </p>
+    </div>
+
+    <div class="lg:col-span-6">
+                    <div class="anim-up grid grid-cols-2 gap-3 pb-8 sm:gap-4" style="--d: 200ms">
+                                    <a href="layanan#kaos"
+   class="group relative block aspect-square overflow-hidden rounded-xl bg-soft ">
+            <img src="images/kategori/kaos.jpg" alt="Kaos" loading="lazy" decoding="async"
+             class="h-full w-full object-cover transition duration-700 group-hover:scale-105">
+        <span class="absolute bottom-3 left-3 rounded-md bg-white px-3 py-1.5 text-sm font-semibold text-navy">Kaos</span>
+    <span class="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full bg-white text-navy opacity-0 transition duration-300 group-hover:opacity-100" aria-hidden="true">&rarr;</span>
+</a>
+                                    <a href="layanan#polo"
+   class="group relative block aspect-square overflow-hidden rounded-xl bg-soft translate-y-8">
+            <img src="images/kategori/polo.jpg" alt="Polo" loading="lazy" decoding="async"
+             class="h-full w-full object-cover transition duration-700 group-hover:scale-105">
+        <span class="absolute bottom-3 left-3 rounded-md bg-white px-3 py-1.5 text-sm font-semibold text-navy">Polo</span>
+    <span class="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full bg-white text-navy opacity-0 transition duration-300 group-hover:opacity-100" aria-hidden="true">&rarr;</span>
+</a>
+                                    <a href="layanan#hoodie"
+   class="group relative block aspect-square overflow-hidden rounded-xl bg-soft ">
+            <img src="images/kategori/hoodie.jpg" alt="Hoodie" loading="lazy" decoding="async"
+             class="h-full w-full object-cover transition duration-700 group-hover:scale-105">
+        <span class="absolute bottom-3 left-3 rounded-md bg-white px-3 py-1.5 text-sm font-semibold text-navy">Hoodie</span>
+    <span class="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full bg-white text-navy opacity-0 transition duration-300 group-hover:opacity-100" aria-hidden="true">&rarr;</span>
+</a>
+                                    <a href="layanan#jersey"
+   class="group relative block aspect-square overflow-hidden rounded-xl bg-soft translate-y-8">
+            <img src="images/kategori/jersey.jpg" alt="Jersey" loading="lazy" decoding="async"
+             class="h-full w-full object-cover transition duration-700 group-hover:scale-105">
+        <span class="absolute bottom-3 left-3 rounded-md bg-white px-3 py-1.5 text-sm font-semibold text-navy">Jersey</span>
+    <span class="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full bg-white text-navy opacity-0 transition duration-300 group-hover:opacity-100" aria-hidden="true">&rarr;</span>
+</a>
+                            </div>
+            </div>
+</section>
+
+</div>
+
+
+<section class="container-x pb-4">
+    <div class="grid gap-x-10 gap-y-8 border-t border-slate-200 pt-10 sm:grid-cols-2 lg:grid-cols-4" data-stagger>
+                    <div data-reveal>
+                <p class="font-semibold text-navy">Produksi sendiri</p>
+                <p class="mt-2 text-sm leading-relaxed text-muted">Proses dikerjakan langsung oleh tim produksi GAFA.</p>
+            </div>
+                    <div data-reveal>
+                <p class="font-semibold text-navy">Custom sesuai kebutuhan</p>
+                <p class="mt-2 text-sm leading-relaxed text-muted">Desain, bahan, dan jenis sablon disesuaikan.</p>
+            </div>
+                    <div data-reveal>
+                <p class="font-semibold text-navy">Konsultasi pemesanan</p>
+                <p class="mt-2 text-sm leading-relaxed text-muted">Diskusikan kebutuhan Anda sebelum memesan.</p>
+            </div>
+                    <div data-reveal>
+                <p class="font-semibold text-navy">Berbagai kebutuhan</p>
+                <p class="mt-2 text-sm leading-relaxed text-muted">Dari satuan komunitas hingga seragam perusahaan.</p>
+            </div>
+            </div>
+</section>
+
+
+<section class="container-x pt-20 lg:pt-28" data-reveal>
+    <div class="grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
+        <div class="lg:col-span-6">
+            <div class="aspect-[4/3] overflow-hidden rounded-2xl bg-soft">
+                <img src="images/bahan.jpg" alt="Tumpukan kain bahan pakaian" loading="lazy" decoding="async" class="h-full w-full object-cover transition duration-700 hover:scale-105">
+            </div>
+            <p class="mt-3 text-xs text-muted">Gambar bersifat ilustrasi.</p>
+        </div>
+        <div class="lg:col-span-6">
+            <h2 class="section-title">Mulai dari bahan yang tepat.</h2>
+            <p class="mt-4 max-w-md leading-relaxed text-muted">Setiap pesanan dimulai dari pemilihan bahan. Kami bantu menyesuaikannya dengan kebutuhan Anda.</p>
+            <dl class="mt-8 divide-y divide-slate-200 border-y border-slate-200 text-sm">
+                <div class="grid grid-cols-3 gap-4 py-3.5"><dt class="font-semibold text-navy">Fungsi</dt><dd class="col-span-2 text-ink">Bahan disesuaikan dengan kegunaan pakaian.</dd></div>
+                <div class="grid grid-cols-3 gap-4 py-3.5"><dt class="font-semibold text-navy">Anggaran</dt><dd class="col-span-2 text-ink">Pilihan bahan didiskusikan sesuai anggaran Anda.</dd></div>
+                <div class="grid grid-cols-3 gap-4 py-3.5"><dt class="font-semibold text-navy">Warna</dt><dd class="col-span-2 text-ink">Warna dapat disesuaikan dengan identitas brand atau komunitas.</dd></div>
+            </dl>
+            <a href="layanan#jenis" class="btn-outline mt-8">Lihat jenis pakaian</a>
+        </div>
+    </div>
+</section>
+
+
+<section class="container-x pt-20 lg:pt-28" data-reveal>
+    <div class="flex flex-col gap-8 rounded-2xl bg-navy p-8 sm:p-12 md:flex-row md:items-center md:justify-between">
+        <div class="max-w-xl">
+            <h2 class="text-2xl font-bold leading-tight tracking-tight text-white sm:text-3xl">
+                Punya kebutuhan apparel custom? Mari diskusikan bersama GAFA.
+            </h2>
+            <p class="mt-3 text-white/70">Ceritakan dulu idenya, kami bantu dari sana.</p>
+        </div>
+        <div class="flex shrink-0 flex-col gap-3 sm:flex-row">
+            <a href="https://wa.me/6285257919974?text=Halo%20GAFA%2C%20saya%20ingin%20konsultasi%20kebutuhan%20konveksi%2Fsablon%20custom."  target="_blank" rel="noopener"  class="btn-light">Konsultasi via WhatsApp</a>
+            <a href="layanan" class="btn-ghost-light">Lihat Layanan</a>
+        </div>
+    </div>
+</section>
+
+</main>
+
+
+<footer class="mt-24 bg-navy text-white/70">
+    <div class="container-x grid gap-12 py-14 md:grid-cols-12">
+        <div class="md:col-span-5">
+                            <img src="images/logo-white.png" alt="GAFA Konveksi &amp; Sablon" class="h-12 w-auto">
+                <p class="mt-3 text-xs font-medium uppercase tracking-wider text-white/50">Konveksi &amp; Sablon</p>
+                        <p class="mt-4 max-w-sm text-sm leading-relaxed">Solusi konveksi dan sablon custom untuk kebutuhan komunitas, perusahaan, organisasi, dan brand Anda.</p>
+        </div>
+
+        <div class="md:col-span-3">
+            <p class="text-sm font-semibold text-white">Menu</p>
+            <ul class="mt-4 space-y-3 text-sm">
+                                    <li><a href="http://127.0.0.1:8000" class="transition hover:text-white">Beranda</a></li>
+                                    <li><a href="layanan" class="transition hover:text-white">Layanan</a></li>
+                                    <li><a href="tentang-kami" class="transition hover:text-white">Tentang Kami</a></li>
+                                    <li><a href="kontak" class="transition hover:text-white">Kontak</a></li>
+                            </ul>
+        </div>
+
+        <div class="md:col-span-4">
+            <p class="text-sm font-semibold text-white">Kontak</p>
+            <ul class="mt-4 space-y-3 text-sm">
+                                    <li><a href="https://wa.me/6285257919974?text=Halo%20GAFA%2C%20saya%20ingin%20konsultasi%20pemesanan." target="_blank" rel="noopener" class="transition hover:text-white">WhatsApp: +6285257919974</a></li>
+                                                                                <li class="leading-relaxed">Jl. Saritama Gg. Gotong Royong, Gadel, Kec. Tandes, Surabaya, Jawa Timur</li>
+            </ul>
+        </div>
+    </div>
+    <div class="border-t border-white/10">
+        <div class="container-x py-6 text-xs text-white/50">&copy; 2026 GAFA Konveksi &amp; Sablon. Hak cipta dilindungi.</div>
+    </div>
+</footer>
+
+    <a href="https://wa.me/6285257919974?text=Halo%20GAFA%2C%20saya%20ingin%20konsultasi%20pemesanan." target="_blank" rel="noopener"
+       class="fixed bottom-5 right-5 z-40 inline-flex items-center rounded-full bg-navy px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-navy/20 transition hover:bg-royal sm:hidden">
+        Chat WhatsApp
+    </a>
+
+<div x-data="infoToast(JSON.parse('[{\u0022title\u0022:\u0022Info pesanan\u0022,\u0022text\u0022:\u0022Minimal order 12 pcs (1 lusin) untuk setiap pesanan custom.\u0022,\u0022cta\u0022:\u0022Lihat layanan\u0022,\u0022href\u0022:\u0022http:\\\/\\\/127.0.0.1:8000\\\/layanan\u0022,\u0022ext\u0022:false},{\u0022title\u0022:\u0022Teknik sablon\u0022,\u0022text\u0022:\u0022Tersedia sablon DTF dan Plastisol. Kami bantu pilihkan yang paling cocok untuk desain Anda.\u0022,\u0022cta\u0022:\u0022Tanya via WhatsApp\u0022,\u0022href\u0022:\u0022https:\\\/\\\/wa.me\\\/6285257919974?text=Halo%20GAFA%2C%20saya%20ingin%20tanya%20soal%20teknik%20sablon.\u0022,\u0022ext\u0022:true},{\u0022title\u0022:\u0022Harga\u0022,\u0022text\u0022:\u0022Harga final dikonfirmasi sesuai spesifikasi: bahan, sablon, dan jumlah pesanan.\u0022,\u0022cta\u0022:\u0022Konsultasi harga\u0022,\u0022href\u0022:\u0022https:\\\/\\\/wa.me\\\/6285257919974?text=Halo%20GAFA%2C%20saya%20ingin%20konsultasi%20harga%20pesanan%20custom.\u0022,\u0022ext\u0022:true},{\u0022title\u0022:\u0022Punya desain sendiri?\u0022,\u0022text\u0022:\u0022Kirim desain atau referensi Anda saat konsultasi, kami kerjakan sesuai kebutuhan.\u0022,\u0022cta\u0022:\u0022Kirim via WhatsApp\u0022,\u0022href\u0022:\u0022https:\\\/\\\/wa.me\\\/6285257919974?text=Halo%20GAFA%2C%20saya%20punya%20desain%20untuk%20dikerjakan.\u0022,\u0022ext\u0022:true},{\u0022title\u0022:\u0022Jenis pakaian\u0022,\u0022text\u0022:\u0022Kaos, polo, hoodie, jersey, PDL, dan wearpack bisa dipesan custom.\u0022,\u0022cta\u0022:\u0022Lihat jenis pakaian\u0022,\u0022href\u0022:\u0022http:\\\/\\\/127.0.0.1:8000\\\/layanan#jenis\u0022,\u0022ext\u0022:false}]'))" x-init="start()" x-show="show" x-cloak
+     x-transition:enter="transition ease-out duration-500" x-transition:enter-start="opacity-0 translate-y-4" x-transition:enter-end="opacity-100 translate-y-0"
+     x-transition:leave="transition ease-in duration-300" x-transition:leave-start="opacity-100 translate-y-0" x-transition:leave-end="opacity-0 translate-y-2"
+     class="fixed bottom-5 left-5 z-40 hidden w-72 sm:block" role="status" aria-live="polite">
+    <div class="relative rounded-xl border border-slate-200 bg-white p-4 pr-9 shadow-lg shadow-navy/10">
+        <p class="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-wider text-royal">
+            <span class="h-1.5 w-1.5 rounded-full bg-royal"></span>
+            <span x-text="cur.title"></span>
+        </p>
+        <p class="mt-1.5 text-sm leading-relaxed text-ink" x-text="cur.text"></p>
+        <a x-bind:href="cur.href" x-bind:target="cur.ext ? '_blank' : '_self'" rel="noopener"
+           class="mt-2.5 inline-block text-sm font-semibold text-navy transition-colors hover:text-royal" x-text="cur.cta + ' →'"></a>
+        <button type="button" x-on:click="close()" aria-label="Tutup"
+                class="absolute right-2 top-2 flex h-6 w-6 items-center justify-center rounded-md text-muted hover:bg-soft hover:text-navy">&times;</button>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('alpine:init', function () {
+        Alpine.data('infoToast', function (items) {
+            return {
+                items: items, i: 0, show: false, shown: 0, closed: false,
+                get cur() { return this.items[this.i % this.items.length]; },
+                start() {
+                    try { if (sessionStorage.getItem('gafa-toast-off')) { this.closed = true; return; } } catch (e) {}
+                    var self = this;
+                    setTimeout(function () { self.cycle(); }, 8000);
+                },
+                cycle() {
+                    if (this.closed || this.shown >= 4) return;
+                    var self = this;
+                    this.show = true;
+                    this.shown++;
+                    setTimeout(function () {
+                        self.show = false;
+                        setTimeout(function () { self.i++; self.cycle(); }, 20000);
+                    }, 6000);
+                },
+                close() {
+                    this.show = false;
+                    this.closed = true;
+                    try { sessionStorage.setItem('gafa-toast-off', '1'); } catch (e) {}
+                }
+            };
+        });
+    });
+</script>
+</body>
+</html>
+
